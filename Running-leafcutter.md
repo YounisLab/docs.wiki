@@ -7,6 +7,8 @@ The actual leafcutter program will be run on Docker using https://hub.docker.com
 
 # Running
 
+Start by following the instructions here: http://davidaknowles.github.io/leafcutter/articles/Usage.html
+
 Depending on the sample, you might get an error like the following when running the `leafcutter_cluster_regtools.py` step:
 
 ```
