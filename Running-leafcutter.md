@@ -16,7 +16,7 @@ IndexError: list index out of range
 
 Follow this step to fix this issue: https://github.com/davidaknowles/leafcutter/issues/176#issuecomment-841301578
 
-Make sure to also use the `-checkchrom` flag.
+Make sure to also use the `-checkchrom` flag when running the clustering.
 
 
 
