@@ -1,6 +1,6 @@
 # Setup
 
-MntJULiP doesn't necessarily need a Dockerfile, since it is a python package and you could use `virtualenv` anyways, however, there might be issues with the cmake version on the clusters so it's better to use Docker anyways.
+MntJULiP doesn't necessarily need a Dockerfile, since it is a python package and you could use `virtualenv`, however, there might be issues with the cmake version on the clusters so it's better to use Docker anyways.
 
 Here's the Dockerfile that should be saved and run in the MntJULiP source folder:
 
