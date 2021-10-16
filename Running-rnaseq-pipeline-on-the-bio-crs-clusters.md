@@ -1,8 +1,8 @@
-### Introduction 
+# Introduction 
 
 [rnaseq-pipeline](https://github.com/younisLab/rnaseq-pipeline) is a nextflow-based pipeline that we use to process RNA-Seq data. The pipeline takes as input a folder of `.fastq` files and uses various off-the-shelf bioinformatics tools to process them into the desired output. More details can be found in the repo.
 
-### Running the pipeline
+# Running the pipeline
 
 The pipeline is run with the following args:
 
