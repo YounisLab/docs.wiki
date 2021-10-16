@@ -10,3 +10,4 @@ docker pull xinglab/rmats
 
 # Running
 
+Start by following the instructions here: https://github.com/Xinglab/rmats-turbo/blob/v4.1.1/README.md#usage
